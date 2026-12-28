@@ -130,9 +130,9 @@
     "oid": "91b4d3f4419515fa38e714c6b2607f8aa46a59ee"
   },
   "moruoxian/moruoxian": {
-    "added": 5545,
-    "deleted": 1454,
-    "oid": "276d9b367c6088ab51087a0cc0cd6476cf3e9378"
+    "added": 5580,
+    "deleted": 1513,
+    "oid": "de28769d6c924ac44ae043ec83f09ea13aed26da"
   },
   "moruoxian/mqtt-simulator-tauri": {
     "added": 14508,
